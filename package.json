@@ -1,0 +1,39 @@
+{
+  "name": "inkcome-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for airdrop farming, yield farming and dip funds on Ink",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "typecheck": "tsc -p .",
+    "setup:privy": "tsx scripts/setup-privy.ts",
+    "verify:contracts": "tsx scripts/verify-contracts.ts",
+    "test:fork": "tsx scripts/fork-test.ts",
+    "privy:smoke": "tsx scripts/privy-smoke.ts",
+    "fee:estimate": "tsx scripts/fee-estimate.ts",
+    "test:db": "tsx scripts/db-selftest.ts",
+    "test:all": "tsx scripts/test-all.ts",
+    "test:bot": "node --import tsx scripts/test-bot.ts",
+    "price:check": "tsx scripts/price-check.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@privy-io/node": "^0.43.0",
+    "dotenv": "^18.0.10",
+    "grammy": "^1.48.0",
+    "tsx": "^4.23.16",
+    "viem": "^2.58.15",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
